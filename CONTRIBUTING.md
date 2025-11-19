@@ -23,7 +23,7 @@
 ```bash
 # Fork el repositorio en GitHub
 # Luego clona tu fork
-git clone https://github.com/tu-usuario/tres-en-raya.git
+git clone https://github.com/Diego-Campo/tres-en-raya.git
 cd tres-en-raya
 ```
 
