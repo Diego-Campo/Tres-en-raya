@@ -103,4 +103,4 @@ Las contribuciones son bienvenidas. Si encuentras algún error o tienes sugerenc
 Si tienes preguntas o sugerencias, no dudes en abrir un issue en este repositorio.
 
 ---
-*Desarrollado como práctica educativa - Universidad/Institución*
+*Desarrollado como práctica educativa - UNAD*
